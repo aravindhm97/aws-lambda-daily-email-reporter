@@ -1,0 +1,5 @@
+# requirements.txt
+# Python packages required by your AWS Lambda function
+
+requests==2.32.3
+pytz==2024.2
